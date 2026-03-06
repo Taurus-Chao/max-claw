@@ -1,0 +1,11 @@
+{
+  "id": "matrix-mcp",
+  "name": "Matrix MCP Tools",
+  "version": "1.0.0",
+  "description": "Agent-server tools via MCP protocol",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

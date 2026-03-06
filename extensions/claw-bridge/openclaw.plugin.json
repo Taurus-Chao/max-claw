@@ -1,0 +1,21 @@
+{
+  "id": "claw-bridge",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "serverUrl": {
+        "type": "string",
+        "description": "Base URL of the claw-server bridge endpoint"
+      },
+      "timeoutMs": {
+        "type": "number",
+        "description": "HTTP POST timeout in milliseconds"
+      },
+      "verbose": {
+        "type": "boolean",
+        "description": "Log every forwarded event to console"
+      }
+    }
+  }
+}

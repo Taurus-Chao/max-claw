@@ -1,0 +1,15 @@
+{
+  "name": "@openclaw/claw-bridge",
+  "version": "0.0.1",
+  "description": "Bridge plugin: forwards all OpenClaw message events to claw-server",
+  "type": "module",
+  "dependencies": {},
+  "devDependencies": {
+    "openclaw": "workspace:*"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
